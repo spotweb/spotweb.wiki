@@ -1,0 +1,1 @@
+Where is the installation page gone to?
