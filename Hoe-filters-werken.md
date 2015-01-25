@@ -1,7 +1,8 @@
 Een filter bestaat uit een hoofdcategory, een type en vervolgens een subcategory. Welke er allemaal zijn staan in [SpotCategories.php](https://github.com/spotweb/spotweb/blob/master/lib/SpotCategories.php), de huidige lijst bestaat uit:
 
 
-|_. Category |_. Type  |_. Subcategorieen |_. Filter |
+| Category |  Type  | Subcategorieen | Filter |
+--- | --- | --- | ---
 | Beeld | | | cat0|
 | | Film | | cat0_z0|
 | | | Formaat | cat0_z0_aXX |
