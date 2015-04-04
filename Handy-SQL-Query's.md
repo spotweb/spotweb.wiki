@@ -72,7 +72,7 @@ _Replace xxxxxx with a word like (FTDworld) this will delete all spots with that
 To delete spots with more than 5 spam reports:
 
 ```php
-DELETE FROM spots WHERE messageid IN (SELECT nntpref FROM reportsxover
+DELETE FROM spots WHERE messageid IN (SELECT nntpref FROM reportsxover)
 GROUP BY nntpref
 HAVING ( COUNT(nntpref) > 5 );
 ```
