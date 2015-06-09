@@ -76,7 +76,7 @@ DELETE FROM spots WHERE messageid IN (SELECT nntpref FROM reportsxover)
 GROUP BY nntpref
 HAVING ( COUNT(nntpref) > 5 );
 ```
-Since the above does not seem to work any longer i'm using this to remove spots with 3 or higher reports:
+Since the above does not seem to work any longer i'm using this to remove spots with 5 or higher reports:
 You could change the number to anything you like and put this in a cronjob to automatically remove spots that have 5+ reports.
 
 ```php
