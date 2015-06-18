@@ -1,6 +1,11 @@
 # Performance tips and tricks
 Spotweb is thought to be optimized for most situations you can use Spotweb with. However, there are always some tricks to make Spotweb perform even faster. Depending on your workload (eg: a private system or a public system) and your actual hardware these tips might help to optimize Spotweb.
 
+## Use Nginx instead of Apache
+As stated in the Nginx Wiki: 'Nginx is known for its high performance, stability, rich feature set, simple configuration, and low resource consumption.'
+
+In several benchmarks available on the web, Nginx performance and memory consumption was (far more) better than any other webserver (e.g. Apache, Lighttpd, etc.)
+
 ## Retrieve full spots
 By making Spotweb retrieve the spots in full, Spotweb doesn't have to connect to the usenet server to retrieve the spot in full. It also does not need to validate the RSA signature and it allows for some small additional filtering capabilities. If you are running a larger Spotweb install you should really enable these settings.
 
