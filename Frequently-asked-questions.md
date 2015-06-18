@@ -104,6 +104,10 @@ If your system is not a very slow system this should usually not happen -- Spotw
 
 If you think your computer system is setup properly and not overloaded by itself, but Spotweb still runs slow you could enable 'timing' in the settings pages. This will create a timing trace at the bottom on each page. Please submit this complete timing trace in a properly formatted way as a new issue and we will take a look at it why your system is slow.
 
+### 'Retrieval of spots keeps crashing'
+
+You can pass the '--debug' command to ````retrieve.php```` which can give useful debug info about the crash.
+
 ### 'Retrieval of spots is really slow' or 'My database is huge'
 
 Spotweb has some extra checks built in to make sure the database will not logically corrupt itself, this makes retrieval of spots slower. Besides these extra checks you can tune Spotweb to retrieve almost no data (which is comparable with other Spotnet clients) till retrieving almost anything and everything.
