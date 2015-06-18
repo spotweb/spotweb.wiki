@@ -67,10 +67,6 @@ This has been implemented. Please make sure you are logged on using and you are 
 
 This has been implemented. Please make sure you are logged on using and you are not using the built-in 'admin' account.
 
-### What is the username and password of the administrative account?
-
-Username is 'admin' and password is 'admin'. Please change this password.
-
 ### I've changed some filters but now everything is wrong.
 
 You can pass the '--reset-filters' command to ````upgrade-db.php```` which will reset everyone's filters.
