@@ -49,11 +49,8 @@ Deze apache regels zullen nu automatisch herschreven worden naar Microsoft IIS r
 ###NGINX###
 Voor nginx hoef je geen modules aan te zetten. Zet in bijvoorbeeld /etc/nginx/sites-enabled/default het volgende:
 
-    location /spotweb {
-       if ($uri !~ "api/"){
-          rewrite api/?$ /spotweb/index.php?page=newznabapi last;
-       }
-    }
+    rewrite ^/spotweb/api/?$ /spotweb/index.php?page=newznabapi last;
+
 ###Lighttpd###
 in /etc/lighttpd/lighttpd.conf
 zorgen dat de module mod_url.rewrite aanstaat:
