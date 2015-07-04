@@ -1,0 +1,1 @@
+[Full step-by-step installation and basic configuration guide](http://www.htpcguides.com/install-spotweb-on-banana-pi-for-personal-usenet-indexer/)
