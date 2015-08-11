@@ -13,3 +13,5 @@ If this points to the old http://jij.haatmij.nl/spotnet/* URL's then you need to
     exit
 
 Now run retrieve.php to update your blacklist and whitelist entries.
+
+A pull-request has been made to fix this in the master branch.
