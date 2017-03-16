@@ -14,3 +14,24 @@ Waarschijnlijk staat er een puntkomma voor wat betekent dat het uitgecommentarie
    date.timezone="Europe/Amsterdam"
 ```
 Sla nu de PHP.ini op en de waarschuwing moet weg zijn.
+
+## Using a seperate SSL proxy
+
+Normally spotweb detects if it's running under SSL (server) except when a reverse proxy, like NGINX, is used for implementing redirection from https to http.
+
+Best solution for this is to include an extra header in the proxy configuration : X_SSL 
+Example: 
+
+'''
+proxy_set_header X-SSL 'on';
+```
+
+Spotweb will detect that header and will prefix all url references with HTTPS.
+As alternative you can create an ownsettings.php in the spotweb root and set ssloverride to true :
+
+```
+<?php
+   $settings['ssloverride'] = true;
+?>
+```
+But then you cannot access spotweb without SSL anymore.
