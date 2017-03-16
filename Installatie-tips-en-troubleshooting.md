@@ -22,16 +22,17 @@ Normally spotweb detects if it's running under SSL (server) except when a revers
 Best solution for this is to include an extra header in the proxy configuration : X_SSL 
 Example: 
 
-'''
+'''text
 proxy_set_header X-SSL 'on';
 ```
 
 Spotweb will detect that header and will prefix all url references with HTTPS.
 As alternative you can create an ownsettings.php in the spotweb root and set ssloverride to true :
 
-```
+```text
 <?php
    $settings['ssloverride'] = true;
 ?>
 ```
+
 But then you cannot access spotweb without SSL anymore.
