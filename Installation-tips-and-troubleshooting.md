@@ -1,19 +1,19 @@
-## Tijdzone warning
+## Timezone warning
 
-Als van ''testinstall.php' een waarschuwing krijgt over een timezone die je in moet stellen, of je krijgt de volgende waarschuwing steeds:
+If ''testinstall.php' gives a warning about that the timezone should be set, or next warning is shown:
 
 ```text
 Warning: strftime() [function.strftime]: It is not safe to rely on the system's timezone settings. You are *required* to use the date.timezone setting or the date_default_timezone_set() function. 
 ```
 
-Doe dan het volgende. Zoek eerst op welke PHP.INI jouw PHP gebruikt -- dit is afhankelijk van jouw eigen installatie, bewerk verder bestand en zoek ergens "date.timezone" op in dit bestand.
+Then do the following. Lookfirst at what PHP.INI is used by your PHP - it depends on your own system, further edit file and search "date.timezone" in this file.
 
-Waarschijnlijk staat er een puntkomma voor wat betekent dat het uitgecommentarieerd is. Haal de puntkomma weg, en zorg dat het er staat als volgt:
+Probably there is a semicolon in front meaning it is commented out. Remove the semicolon road, and make sure it is as follows:
 
 ```ini
    date.timezone="Europe/Amsterdam"
 ```
-Sla nu de PHP.ini op en de waarschuwing moet weg zijn.
+Now save PHP.ini and the warning should be gone.
 
 ## Using a seperate SSL proxy
 
