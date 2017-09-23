@@ -12,7 +12,8 @@ If booting with GUI with HDMI and kb/mouse it should load on first boot.
 This is to your pref. if you go headless all the ram can be put to system  
 rather than some to GPU. Having a raspberry I kinda figure this is self-explanatory.
 
-- Install [LAMPA script](http://www.raspberrypi.org/phpBB3/viewtopic.php?t=15819&p=205978) and install options 2,3,4  
+- Install apache, php (latest version) and mysql (or mariadb)
+
 I opted for mysql passwords but you can just use blank fields if you plan to lock this to your LAN.  
 
 Once you get that all good run ``sudo apt-get install php-mdb2-driver-pgsql``  
