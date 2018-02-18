@@ -38,7 +38,7 @@ Controleer vervolgens je gegevens in je site die enabled is:
 		Satisfy all
 	</Directory>
 
-###Microsoft IIS###
+#### Microsoft IIS
 Installeer de URL Rewrite functie in Microsoft IIS (door bijvoorbeeld gebruik te maken van de web platform installer) en dubbelklik op de introductie pagina van je spotweb site op 'URL Rewrite'. Je kunt de bovenstaande apache regels nu omzetten naar IIS regels door aan de rechter kant van het scherm op "import rules" te klikken. In het vak 'Rewrite rules' plak je het volgende:
          
      RewriteCond %{REQUEST_URI} !api/  
@@ -46,7 +46,7 @@ Installeer de URL Rewrite functie in Microsoft IIS (door bijvoorbeeld gebruik te
 
 Deze apache regels zullen nu automatisch herschreven worden naar Microsoft IIS regels. Klik nu rechts boven op toepassen en de regel is toegevoegd. De URL rewrite functie is nu actief.
 
-###NGINX### Synology dsm 6.x
+#### NGINX Synology dsm 6.x
 
 Create a file : www.spotweb.conf aanmaken in /etc/nginx/conf.d
 Content of that file :
@@ -55,7 +55,7 @@ Content of that file :
 
 (this assumes you have a standard installation of spotweb in the web/spotweb folder)
 
-###NGINX###
+#### NGINX (old)
 Voor nginx hoef je geen modules aan te zetten. Zet in bijvoorbeeld /etc/nginx/sites-enabled/default het volgende:
 
     location /spotweb {
@@ -63,7 +63,7 @@ Voor nginx hoef je geen modules aan te zetten. Zet in bijvoorbeeld /etc/nginx/si
           rewrite api/?$ /spotweb/index.php?page=newznabapi last;
        }
     }
-###Lighttpd###
+#### Lighttpd
 in /etc/lighttpd/lighttpd.conf
 zorgen dat de module mod_url.rewrite aanstaat:
 
@@ -97,19 +97,19 @@ toe aan de configuratie van de default website of de juiste VirtualHost.
 ##Testen##
 Om te testen of bovenstaande stappen zijn gelukt, kun je browsen naar http://server/spotweb/api?t=c. Indien je dan een XML-pagina te zien krijgt is de installatie gelukt. De gegevens in deze XML heb je verder niet nodig.
 
-##Gebruiken##
-###Sick Beard###
+## Gebruiken
+### Sick Beard
 Op de pagina http://url.naar.sickbeard/config/providers/ staat onderaan het onderdeel _Configure Custom Newznab Providers_. Hier dien je een naam, een URL en een API-key op te geven.  
 1. Bij **Provider** Name kun je zelf bepalen hoe je het wilt noemen, bijvoorbeeld Spotweb.  
 2. Bij **Site URL** vul je _http://server/spotweb/_ in (uiteraard na aanpassing aan de eigen omgeving).  
 3. Bij **API Key** vul je de API-key van Spotweb in. Deze is in Spotweb te vinden onder _Gebruiker wijzigen_
 
-###CouchPotato###
+### CouchPotato
 Op de pagina http://url.naar.couchpotato/config/ en klik op _Providers_. Op die pagina staat het onderdeel _Newznab_. Hier dien je een host en een API-key op te geven.  
 1. Bij **Host** vul je _server/spotweb_ in (uiteraard na aanpassing aan de eigen omgeving).  
 2. Bij **Apikey** vul je de API-key van Spotweb in. Deze is in Spotweb te vinden onder _Gebruiker wijzigen_
   
-###Headphones###
+### Headphones
 Op de pagina http://url.naar.headphones/config staat _Newznab_ onder _Providers_.  
 1. Vink Newznab aan.  
 2. Bij **Newznabhost** vul je _server/spotweb_ in.  
