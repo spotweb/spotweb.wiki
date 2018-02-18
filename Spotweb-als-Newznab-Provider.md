@@ -2,8 +2,8 @@
 
 It is possible to use Spotweb as a Newznab Provider in scripts like Sickbeard and CouchPotato, so that these scripts cann search in Spotweb. The found results can automatically be parsed by the scripts, without needing to interact with the user. For this scenario, some preparations are needed, depending on the used web server.
 
-##Installatie##
-###Apache###
+### Installatie
+#### Apache
 Make sure that **mod_rewrite** is enabled and **AllowOverride** is set ([more info](http://www.tildemark.com/enable-htaccess-on-apache/)). Create a file called _.htaccess_ and enter the following:
 
 	RewriteEngine on  
