@@ -46,6 +46,15 @@ Installeer de URL Rewrite functie in Microsoft IIS (door bijvoorbeeld gebruik te
 
 Deze apache regels zullen nu automatisch herschreven worden naar Microsoft IIS regels. Klik nu rechts boven op toepassen en de regel is toegevoegd. De URL rewrite functie is nu actief.
 
+###NGINX### Synology dsm 6.x
+
+Create a file : www.spotweb.conf aanmaken in /etc/nginx/conf.d
+Content of that file :
+
+     rewrite /spotweb/api/?$ /spotweb/index.php?page=newznabapi break;
+
+(this assumes you have a standard installation of spotweb in the web/spotweb folder)
+
 ###NGINX###
 Voor nginx hoef je geen modules aan te zetten. Zet in bijvoorbeeld /etc/nginx/sites-enabled/default het volgende:
 
