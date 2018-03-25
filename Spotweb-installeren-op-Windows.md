@@ -2,7 +2,7 @@
 
 Benodigdheden:
 
-- [Xampp](http://sourceforge.net/projects/xampp/files/XAMPP%20Windows/1.7.7/xampp-win32-1.7.7-VC9.zip/download)
+- [Xampp](https://www.apachefriends.org/xampp-files/7.2.3/xampp-win32-7.2.3-0-VC15-installer.exe)
 - [Spotweb](https://github.com/spotweb/spotweb)
 
 Installatie:
