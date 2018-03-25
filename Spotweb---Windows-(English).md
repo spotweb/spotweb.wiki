@@ -7,7 +7,6 @@ Requirements:
 
 Installation:
 
--  Extract the folder in "xampp-win32-1.7.7-VC9.zip" to the hard disk, for example "C:\xampp".
 -  Create the folder: "\\xampp\\htdocs\\spotweb\\".
 -  Copy all files from spotweb to "\\xampp\\htdocs\\spotweb\\".
 -  Start "\\xampp\\xampp-control.exe" and click on "start" by Apache and MySQL.
