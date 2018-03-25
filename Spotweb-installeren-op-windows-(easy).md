@@ -1,4 +1,4 @@
-**Spotweb Easy, in minder dan 3 minuten installeren en configureren...**
+**Spotweb Easy : IS NOT SUPPORTED ANY MORE ! **
 
 **Download:** [Spotweb Easy](https://anonfiles.com/file/b0d4d4fa4fdc7b8657bdd48634ab9aa4)
 
