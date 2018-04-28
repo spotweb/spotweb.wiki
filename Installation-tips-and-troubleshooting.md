@@ -36,3 +36,12 @@ As alternative you can create an ownsettings.php in the spotweb root and set ssl
 ```
 
 But then you cannot access spotweb without SSL anymore.
+
+## Selinux on centos (rhel 7)
+
+To get spotweb working with selinux, you need to execute following commands : 
+
+```
+chcon -t httpd_sys_rw_content_t /var/www/html/spotweb/cache -R
+setsebool httpd_can_network_connect=1
+```
