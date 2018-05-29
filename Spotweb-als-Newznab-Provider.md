@@ -1,6 +1,6 @@
 ## Spotweb as a newznab provider ##
 
-It is possible to use Spotweb as a Newznab Provider in scripts like Sickbeard and CouchPotato, so that these scripts cann search in Spotweb. The found results can automatically be parsed by the scripts, without needing to interact with the user. For this scenario, some preparations are needed, depending on the used web server.
+It is possible to use Spotweb as a Newznab Provider in scripts like Sickbeard, SickGear and CouchPotato, so that these scripts cann search in Spotweb. The found results can automatically be parsed by the scripts, without needing to interact with the user. For this scenario, some preparations are needed, depending on the used web server.
 
 ### Installatie
 #### Apache
