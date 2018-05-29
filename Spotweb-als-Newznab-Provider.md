@@ -1,6 +1,6 @@
 ## Spotweb as a newznab provider ##
 
-It is possible to use Spotweb as a Newznab Provider in scripts like Sickbeard, SickGear and CouchPotato, so that these scripts cann search in Spotweb. The found results can automatically be parsed by the scripts, without needing to interact with the user. For this scenario, some preparations are needed, depending on the used web server.
+It is possible to use Spotweb as a Newznab Provider in scripts like Sickbeard, SickGear and CouchPotato, so that these scripts can search in Spotweb. The found results can automatically be parsed by the scripts, without needing to interact with the user. For this scenario, some preparations are needed, depending on the used web server.
 
 ### Installatie
 #### Apache
@@ -23,12 +23,12 @@ If you made the installation with apt-get, the last line needs to look like this
 
 	RewriteRule api/?$ /spotweb/index.php?page=newznabapi [QSA]  
 	RewriteRule details/([^/]+) /spotweb/index.php?page=getspot&messageid=$1 [L]  
-Als je al een _.htaccess_ bestand hebt voor andere redenen, kun je over het algemeen de code bovenin toevoegen.  
+If you already have a _.htaccess_ file for other reasons, you can generally add the code at the top.
 
-Doe hierna voor Apache-server om de RewriteEngine elke serverstart te laden:  
+Then make the Apache server to load the RewriteEngine every server start:
 	`sudo a2enmod rewrite && sudo /etc/init.d/apache2 restart`
 
-Controleer vervolgens je gegevens in je site die enabled is:
+Then check your data in your site that is enabled:
 
 	<Directory /var/www/spotweb/>
 		Options FollowSymLinks
@@ -39,12 +39,12 @@ Controleer vervolgens je gegevens in je site die enabled is:
 	</Directory>
 
 #### Microsoft IIS
-Installeer de URL Rewrite functie in Microsoft IIS (door bijvoorbeeld gebruik te maken van de web platform installer) en dubbelklik op de introductie pagina van je spotweb site op 'URL Rewrite'. Je kunt de bovenstaande apache regels nu omzetten naar IIS regels door aan de rechter kant van het scherm op "import rules" te klikken. In het vak 'Rewrite rules' plak je het volgende:
-         
-     RewriteCond %{REQUEST_URI} !api/  
-	 RewriteRule api/?$ index.php?page=newznabapi [QSA,L]
+Install the URL Rewrite function in Microsoft IIS (for example by using the web platform installer) and double-click the introduction page of your spotweb site on 'URL Rewrite'. You can now convert the above apache rules to IIS rules by clicking on "import rules" on the right side of the screen. In the 'Rewrite rules' box, you paste the following:
 
-Deze apache regels zullen nu automatisch herschreven worden naar Microsoft IIS regels. Klik nu rechts boven op toepassen en de regel is toegevoegd. De URL rewrite functie is nu actief.
+        RewriteCond %{REQUEST_URI} !api/
+        RewriteRule api/?$ index.php?page=newznabapi [QSA,L]
+
+These apache rules will now automatically be rewritten to Microsoft IIS rules. Now click on top right of apply and the rule has been added. The URL rewrite function is now active.
 
 #### NGINX Synology dsm 6.x
 
@@ -98,7 +98,7 @@ toe aan de configuratie van de default website of de juiste VirtualHost.
 Om te testen of bovenstaande stappen zijn gelukt, kun je browsen naar http://server/spotweb/api?t=c. Indien je dan een XML-pagina te zien krijgt is de installatie gelukt. De gegevens in deze XML heb je verder niet nodig.
 
 ## Gebruiken
-### Sick Beard
+### SickBeard / SickGear
 Op de pagina http://url.naar.sickbeard/config/providers/ staat onderaan het onderdeel _Configure Custom Newznab Providers_. Hier dien je een naam, een URL en een API-key op te geven.  
 1. Bij **Provider** Name kun je zelf bepalen hoe je het wilt noemen, bijvoorbeeld Spotweb.  
 2. Bij **Site URL** vul je _http://server/spotweb/_ in (uiteraard na aanpassing aan de eigen omgeving).  
