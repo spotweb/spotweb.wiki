@@ -55,6 +55,8 @@ Content of that file :
 
 (this assumes you have a standard installation of spotweb in the web/spotweb folder)
 
+Reload Nginx with `sudo nginx -s reload` before testing the XML script!
+
 #### NGINX (old)
 Voor nginx hoef je geen modules aan te zetten. Zet in bijvoorbeeld /etc/nginx/sites-enabled/default het volgende:
 
