@@ -9,7 +9,7 @@ Table's: users, usergroups, usersettings, sessions, settings, grouppermissions, 
 
 Everything else get's truncated
 
-# clear your local cache
+# Clear your local cache
 
 To clear your local cache use the following command
 `php upgrade-db.php --clear-cache`
