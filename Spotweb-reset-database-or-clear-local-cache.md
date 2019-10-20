@@ -13,7 +13,12 @@ Everything else get's truncated
 
 # Clear your local cache
 
-To clear your local cache use the following command
+To clear your local cache use the following command:
 
 `php upgrade-db.php --clear-cache`
 This will truncate the cache table and empty cache folder on-disk. This could save a lot of data.
+
+Or pass `-yes` to auto confirm, this will bypass manual confirmation so clearing cache can be scheduled using cron.
+
+`php upgrade-db.php --clear-cache -yes` 
+Bypass the manual confirmation so clearing cache can be scheduled using cron.
