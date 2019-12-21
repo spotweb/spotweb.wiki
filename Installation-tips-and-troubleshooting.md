@@ -46,7 +46,7 @@ chcon -t httpd_sys_rw_content_t /var/www/html/spotweb/cache -R
 setsebool httpd_can_network_connect=1
 ```
 
-## Using a seperate SSL proxy
+## Using a different path on the proxy
 
 Normally spotweb detects if it's running under a specific path except when a reverse proxy, like NGINX, is used for implementing redirection under a different path.
 
