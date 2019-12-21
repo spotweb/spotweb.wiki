@@ -45,3 +45,14 @@ To get spotweb working with selinux, you need to execute following commands :
 chcon -t httpd_sys_rw_content_t /var/www/html/spotweb/cache -R
 setsebool httpd_can_network_connect=1
 ```
+
+## Using a seperate SSL proxy
+
+Normally spotweb detects if it's running under a specific path except when a reverse proxy, like NGINX, is used for implementing redirection under a different path.
+
+Best solution for this is to include an extra header in the proxy configuration : X-Forwarded-Uri
+ 
+Example NGINX: 
+```
+proxy_set_header X-Forwarded-Uri /spotweb;
+```
