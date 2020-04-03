@@ -19,7 +19,7 @@ Now save PHP.ini and the warning should be gone.
 
 Normally spotweb detects if it's running under SSL (server) except when a reverse proxy, like NGINX, is used for implementing redirection from https to http.
 
-Best solution for this is to include an extra header in the proxy configuration : X_SSL 
+Best solution for this is to include an extra header in the proxy configuration : X-SSL 
 Example: 
 
 ```
@@ -27,6 +27,12 @@ proxy_set_header X-SSL 'on';
 ```
 
 Spotweb will detect that header and will prefix all url references with HTTPS.
+
+On synology NAS you can set the header as follows:
+
+![](https://i.postimg.cc/8cGGBbzj/Knipsel.png) 
+
+
 As alternative you can create an ownsettings.php in the spotweb root and set ssloverride to true :
 
 ```text
