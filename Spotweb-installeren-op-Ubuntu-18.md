@@ -10,6 +10,7 @@ Install addons for php:
     "sudo apt install php-gd"
     "sudo apt install openssl"
     "sudo apt install libapache2-mod-php"
+    "sudo apt install php-curl"
 
 Place the files in the standard file folder for a fresh apache installation. "/var/www/html"
 Start up a browser and go to "http://127.0.0.1/install.php"
