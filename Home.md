@@ -1,6 +1,6 @@
 ![](http://web.archive.org/web/20130821141614im_/https://github-camo.global.ssl.fastly.net/daaf41eebc9fe1ced8effba2272074eacb20f566/687474703a2f2f696d673639362e696d616765736861636b2e75732f696d673639362f353138312f73706f7477656267726973652e706e67)
 
-Spotweb is a web-based version of [Spotnet](http://github.com/Spotnet/Spotnet/wiki) and requires an existing HTTP server. Spotweb requires at least PHP 5.6 or higher to implement it's functions, and run's on Linux, FreeBSD and Windows.
+Spotweb is a web-based version of [Spotnet](http://github.com/Spotnet/Spotnet/wiki) and requires an existing HTTP and database server. Spotweb requires at least PHP 5.6 or higher to implement it's functions, and runs on Linux, FreeBSD and Windows.
 
 This Wiki is free to update, but please make sure any documentation is validated.
 
