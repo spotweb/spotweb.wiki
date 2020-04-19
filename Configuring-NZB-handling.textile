@@ -3,9 +3,10 @@ Spotweb currently suppors the following NZB handling options:
 * No integration with a download client
 * Call Sabnzbd+ using HTTP by Spotweb
 * Call Sabnzbd+ using the users' browser
-* Save file on disk
-* Save file on disk and run a command
+* Save file to disk
+* Save file to disk and run a command
 * Call NZBget using HTTP by Spotweb
+* Call NZBVortex using HTTP by Spotweb
 
 Whether these options are available depends on the permissions a user has, some operations can be 'dangerous' to be available for non-trusted users and are prohibited for several users.
 
@@ -24,10 +25,19 @@ Enter a new group name - eg: 'NZB Handling - NZBGet'. Add this group, and click 
 |Save to file on disk|save|No|When permission is granted|
 |Save file to disk and run a command|runcommand|No|When permission is granted|
 |Call NZBGet through HTTP by SpotWeb|nzbget|Yes|When permission is granted|
+|Call NZBVortex using HTTP by Spotweb|nzbvortex|Yes|When permission is granted|
 
-Spotweb also supports a 'download panel'. This is an way to check your download progress from within Spotweb itself. If your chosen download method supports this, please add the permission 'Use downloads manager API' to your group.
+Spotweb also supports a 'download panel'. This is a way to check your download progress from another download client within Spotweb itself. If your chosen download method supports this, please add the following permission to your group.
+<pre><code>Use downloads manager API</code></pre>
 
-Click on the tab 'Userlist' and select the user which you want to grant the permission to. Select the checkbox for the users' group.
+Follow these steps to achieve this:
+# Click on the ‘config’ button
+# Click on ‘User & group management’
+# Click on Grouplist
+# Press the + sign at the bottom of this group list
+# Use the following as name: Use downloads manager API
+# Go to the Userlist and click on the user you want to give this permission.
+# Select the checkbox before Use downloads manager API and save it.
 
 Now the user is able to select the granted download method using its' preference screen.
 
