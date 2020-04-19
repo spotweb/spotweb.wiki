@@ -110,8 +110,9 @@ _Replace xxxxxx with the name of the poster from which you would like to remove 
 
 ### Optimize database, to save diskspace.
 ```php
-OPTIMIZE TABLE `commentsxover` , `spotsstatelist` , `nntp` , `spots` , `spotsfull`;
+OPTIMIZE TABLE `commentsxover` , `spotstatelist` , `spots` , `spotsfull`;
 ```
+
 ### Remove comments from non-existing spots. BE AWARE: Can potentionally remove comments from not retrieved spots.
 ```php 
 DELETE commentsxover FROM commentsxover
