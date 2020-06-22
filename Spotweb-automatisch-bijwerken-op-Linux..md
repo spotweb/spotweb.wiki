@@ -29,7 +29,7 @@ git pull
 echo "Dan wachten tot de pull compleet is."
 wait
 echo "Daarna starten we voor de zekerheid de database upgrade."
-/path/to/php/php upgrade-db.php
+/path/to/php/php bin/upgrade-db.php
 wait
 # Tempfile weer opruimen, anders wordt er maar eenmalig ge-upgrade.
 rm /tmp/.spotweb-upgrade
@@ -44,7 +44,7 @@ git pull
 wait
 echo "Database upgrade..."
 # Command om php locatie te bepalen: "which php"
-/usr/bin/php upgrade-db.php
+/usr/bin/php bin/upgrade-db.php
 wait
 echo "Spotweb is geupdate!"
 ***
