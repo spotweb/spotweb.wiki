@@ -1,5 +1,5 @@
-# Spotweb on Ubuntu 12.04 LTS (Precise Pangolin)
-This Spotweb installation is tested on Ubuntu Server 12.04 LTS (Precise Pangolin). Installation on a desktop system works similarly (but is not tested). The chance that this installation will work on Debian 6.0 squeeze is quite big.
+# Spotweb on Ubuntu 20.04 LTS
+This Spotweb installation is tested on Ubuntu Server 20.04 LTS. Installation on a desktop system works similarly (but is not tested). The chance that this installation will work on Debian 6.0 squeeze is quite big.
 
 ## Installation methods
 There are two methods to install Spotweb on Ubuntu
@@ -9,13 +9,14 @@ Method 1 uses the "spotweb" package in the "universe" repository. The advantage 
 Method 2 is the manual installation from Github. The advantage is that this version is newer than the installation via the package repository, the disadvantage is: the process is slightly longer and more difficult. This method is described here.
 
 ## Install spotweb dependencies
-    sudo apt-get install apache2 php5 php5-curl php5-gd php5-gmp 
-
+    sudo apt-get install apache2 php7.4 php7.4-curl php7.4-gd php7.4-gmp php7.4-xml php7.4-mbstring php7.4-zip
+ 
 ### Configure the PHP timezone
-    sudo sed -i "s/^;date.timezone =.*/date.timezone = Europe\/Amsterdam/" /etc/php5/*/php.ini
+    sudo sed -i "s/^;date.timezone =.*/date.timezone = Europe\/Amsterdam/" /etc/php/7.4/cli/php.ini
+    sudo sed -i "s/^;date.timezone =.*/date.timezone = Europe\/Amsterdam/" /etc/php/7.4/apache2/php.ini
 
 ### Create database (mysql)
-    sudo apt-get install mysql-server mysql-client php5-mysql
+    sudo apt-get install mysql-server mysql-client php7.4-mysql
     sudo /etc/init.d/apache2 restart
 
 ### Prepare the spotweb database for usage
