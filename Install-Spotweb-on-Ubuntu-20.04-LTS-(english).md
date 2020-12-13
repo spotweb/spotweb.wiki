@@ -20,13 +20,7 @@ Method 2 is the manual installation from Github. The advantage is that this vers
     sudo /etc/init.d/apache2 restart
 
 ### Prepare the spotweb database for usage
-Don't forget to use a better password.
-Use this password in the database settings (view below)
-
-    sudo mysql
-    CREATE DATABASE spotweb;
-    GRANT ALL PRIVILEGES ON spotweb.* TO "spotweb"@"localhost" IDENTIFIED BY "DB_Verander_Mij_!";
-    \q
+    Please use the root password for mysql in install.php
 
 ## Install spotweb
     wget https://github.com/spotweb/spotweb/tarball/master
