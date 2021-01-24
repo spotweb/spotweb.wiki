@@ -1,4 +1,4 @@
-# Spotweb on Fedora 33 - INTERMITTEND SAVE / WORK IN PROGRESS
+# Spotweb on Fedora 33
 This Spotweb installation is tested on Fedora (server) 33 as a virtual machine without GUI (console only). This VM has been given 2 cores and 4GB RAM and runs a headless torrent client, Jackett and NZBHydra2 alongside spotweb. Performance and resources are not an issue but obviously, 2 more cores would help somewhat if you can spare them. Installation on a desktop system should work similarly (but is not tested). These instructions should suffice with minimal changes for Fedora Workstation 32/33, and RHEL / CentOS 8 or derivatives.
 
 ## Enable necessary and optional repositories
