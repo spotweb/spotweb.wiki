@@ -6,7 +6,7 @@ This Spotweb installation is tested on Fedora (server) 33 as a virtual machine w
     sudo dnf config-manager --add-repo=https://negativo17.org/repos/fedora-multimedia.repo
 
 ## Update the system
-Update the system and reboot for a fresh start. Answer Yes when asked to accept the new repo's
+### Update the system and reboot for a fresh start. Answer Yes when asked to accept the new repo's
     sudo dnf update
     sudo reboot
 
