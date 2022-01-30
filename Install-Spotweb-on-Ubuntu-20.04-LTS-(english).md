@@ -61,7 +61,7 @@ Open **http://localhost/spotweb/install.php** in your browser. The "localhost" c
 Copy the whole displayed text, including the "<?php"!
 Edit the file below and paste the text there.
 
-    vi /var/www/spotweb/dbsettings.inc.php
+    vi /var/www/html/spotweb/dbsettings.inc.php
 
 You can now close the install webseite
 
@@ -71,7 +71,7 @@ You can now close the install webseite
 This can take some time, even with a fast connection
 I suggest you execute this command in a "screen".
 
-    php /var/www/spotweb/retrieve.php
+    php /var/www/html/spotweb/retrieve.php
 
 ### Backup your database (optional)
     sudo mysqldump spotweb | bzip2 -c > spotweb-`date +"%Y-%m-%d"`.mysql.bz2
@@ -82,7 +82,7 @@ I suggest you execute this command in a "screen".
 
 ### Refresh the database every 4 hours
     sudo crontab -e
-    0	*/4	*	*	*	/usr/bin/php /var/www/spotweb/retrieve.php >> /var/log/spotweb
+    0	*/4	*	*	*	/usr/bin/php /var/www/html/spotweb/retrieve.php >> /var/log/spotweb
 
 ## Spotweb !
 Now go to your spotweb site. The "localhost" part can be a url or an IP number, according to your settings
