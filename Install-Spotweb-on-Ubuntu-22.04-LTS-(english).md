@@ -1,22 +1,22 @@
-# Spotweb on Ubuntu 20.04 LTS
-This Spotweb installation is tested on Ubuntu Server 20.04 LTS. Installation on a desktop system works similarly (but is not tested). The chance that this installation will work on Debian 6.0 squeeze is quite big.
+# Spotweb on Ubuntu 22.04 LTS
+This Spotweb installation is tested on Ubuntu Server 22.04 LTS. Installation on a desktop system works similarly (but is not tested). 
 
 ## Installation methods
 There are two methods to install Spotweb on Ubuntu
 
-Method 1 uses the "spotweb" package in the "universe" repository. The advantage is: It is easier, the disadvantage is: The package is slightly older than the manual installation. 
+Method 1 uses the "spotweb" package in the "universe" repository. The advantage is: It is easier, the disadvantage is: The package is slightly older than the manual installation. (Outdated! Last update: 2019-10-18)
 
 Method 2 is the manual installation from Github. The advantage is that this version is newer than the installation via the package repository, the disadvantage is: the process is slightly longer and more difficult. This method is described here.
 
 ## Install spotweb dependencies
-    sudo apt-get install apache2 php7.4 php7.4-curl php7.4-gd php7.4-gmp php7.4-xml php7.4-mbstring php7.4-zip
+    sudo apt-get install -y apache2 php8.1 php8.1-curl php8.1-gd php8.1-gmp php8.1-xml php8.1-mbstring php8.1-zip git
  
 ### Configure the PHP timezone
-    sudo sed -i "s/^;date.timezone =.*/date.timezone = Europe\/Amsterdam/" /etc/php/7.4/cli/php.ini
-    sudo sed -i "s/^;date.timezone =.*/date.timezone = Europe\/Amsterdam/" /etc/php/7.4/apache2/php.ini
+    sudo sed -i "s/^;date.timezone =.*/date.timezone = Europe\/Amsterdam/" /etc/php/8.1/cli/php.ini
+    sudo sed -i "s/^;date.timezone =.*/date.timezone = Europe\/Amsterdam/" /etc/php/8.1/apache2/php.ini
 
 ### Create database (mysql)
-    sudo apt-get install mysql-server mysql-client php7.4-mysql
+    sudo apt-get install -y mysql-server mysql-client php8.1-mysql
     sudo /etc/init.d/apache2 restart
 
 ### Prepare the spotweb database for usage
@@ -30,20 +30,21 @@ Please use the root password for mysql in install.php
     exit
 
 ## Install spotweb
-    wget https://github.com/spotweb/spotweb/tarball/master
-    tar -xvzf master
-    sudo mv spotweb-spotweb-* /var/www/html/spotweb
-    rm master
+    sudo git clone https://github.com/spotweb/spotweb.git /var/www/html/spotweb
+    sudo mkdir /var/www/html/spotweb/cache
+    sudo chmod 777 /var/www/html/spotweb/cache
+    sudo chown -R www-data: /var/www/html/spotweb/*
 
 ## Configure spotweb
 Open **http://localhost/spotweb/install.php** in your browser. The "localhost" can also be a domain or an IP, depending on your settings.
 
 ### PHP settings
-* Make sure everything is "OK", except "DB::pgsql" and "Own settings file", they may be "NOT OK".
+* Make sure everything is "OK", except "PostgreSQL (PDO)", "SQLite (PDO)", "bcmath" and "Own settings file", they may be "NOT OK".
 * Select: Next
 
 ### Database settings
-* Enter the password you used to prepare the database here.
+* Enter the password you used to prepare the database here.   
+  Database name, username, password "spotweb" should work.
 * Select: Verify database
 
 ### Usenet server settings
@@ -57,11 +58,11 @@ Open **http://localhost/spotweb/install.php** in your browser. The "localhost" c
 * Fill in the "Administrative user".
 * Select: Create system
 
-### Installation succesful
+### Installation successful
 Copy the whole displayed text, including the "<?php"!
 Edit the file below and paste the text there.
 
-    vi /var/www/html/spotweb/dbsettings.inc.php
+    nano /var/www/html/spotweb/dbsettings****.inc.php
 
 You can now close the install webseite
 
@@ -78,7 +79,7 @@ I suggest you execute this command in a "screen".
 
 ### DO NOT EXECUTE (until you want to restore a backup)
     sudo su -
-    bzip2 -c -d spotweb-2012-08-02.mysql.bz2 | mysql spotweb
+    bzip2 -c -d spotweb-2022-08-02.mysql.bz2 | mysql spotweb
 
 ### Refresh the database every 4 hours
     sudo crontab -e
