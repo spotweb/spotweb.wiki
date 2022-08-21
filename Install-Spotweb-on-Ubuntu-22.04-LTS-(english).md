@@ -62,7 +62,7 @@ Open **http://localhost/spotweb/install.php** in your browser. The "localhost" c
 Copy the whole displayed text, including the "<?php"!
 Edit the file below and paste the text there.
 
-    nano /var/www/html/spotweb/dbsettings****.inc.php
+    nano /var/www/html/spotweb/dbsettings.inc.php
 
 You can now close the install webseite
 
