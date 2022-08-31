@@ -83,7 +83,7 @@ I suggest you execute this command in a "screen".
 
 ### Refresh the database every 4 hours
     sudo crontab -e
-    0	*/4	*	*	*	/usr/bin/php /var/www/html/spotweb/retrieve.php >> /var/log/spotweb
+    0 */4 * * *	/usr/bin/php /var/www/html/spotweb/retrieve.php >> /var/log/spotweb
 
 ## Spotweb !
 Now go to your spotweb site. The "localhost" part can be a url or an IP number, according to your settings
