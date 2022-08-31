@@ -64,7 +64,7 @@ Edit the file below and paste the text there.
 
     nano /var/www/html/spotweb/dbsettings.inc.php
 
-You can now close the install webseite
+You can now close the install website.
 
 ## Spotweb database
 
