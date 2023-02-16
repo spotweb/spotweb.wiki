@@ -1,1 +1,0 @@
-Special thanks to DEVSENSE for granting an open source license of there PHP tools.
