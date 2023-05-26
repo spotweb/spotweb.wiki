@@ -1,22 +1,17 @@
 # Spotweb on Ubuntu 22.04 LTS
-This Spotweb installation is tested on Ubuntu Server 22.04 LTS. Installation on a desktop system works similarly (but is not tested). 
-
-## Installation methods
-There are two methods to install Spotweb on Ubuntu
-
-Method 1 uses the "spotweb" package in the "universe" repository. The advantage is: It is easier, the disadvantage is: The package is slightly older than the manual installation. (Outdated! Last update: 2019-10-18)
-
-Method 2 is the manual installation from Github. The advantage is that this version is newer than the installation via the package repository, the disadvantage is: the process is slightly longer and more difficult. This method is described here.
+This Spotweb installation is tested on Ubuntu Server 22.04 LTS.
 
 ## Install spotweb dependencies
-    sudo apt-get install -y apache2 php8.1 php8.1-curl php8.1-gd php8.1-gmp php8.1-xml php8.1-mbstring php8.1-zip git
+    sudo add-apt-repository ppa:ondrej/php
+    sudo apt update
+    sudo apt-get install -y apache2 php8.2 php8.2-curl php8.2-gd php8.2-gmp php8.2-xml php8.2-mbstring php8.2-zip git
  
 ### Configure the PHP timezone
-    sudo sed -i "s/^;date.timezone =.*/date.timezone = Europe\/Amsterdam/" /etc/php/8.1/cli/php.ini
-    sudo sed -i "s/^;date.timezone =.*/date.timezone = Europe\/Amsterdam/" /etc/php/8.1/apache2/php.ini
+    sudo sed -i "s/^;date.timezone =.*/date.timezone = Europe\/Amsterdam/" /etc/php/8.2/cli/php.ini
+    sudo sed -i "s/^;date.timezone =.*/date.timezone = Europe\/Amsterdam/" /etc/php/8.2/apache2/php.ini
 
 ### Create database (mysql)
-    sudo apt-get install -y mysql-server mysql-client php8.1-mysql
+    sudo apt-get install -y mysql-server mysql-client php8.2-mysql
     sudo /etc/init.d/apache2 restart
 
 ### Prepare the spotweb database for usage
