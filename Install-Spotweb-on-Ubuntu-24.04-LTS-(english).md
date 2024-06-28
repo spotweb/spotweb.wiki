@@ -1,17 +1,17 @@
-# Spotweb on Ubuntu 22.04 LTS
-This Spotweb installation is tested on Ubuntu Server 22.04 LTS.
+# Spotweb on Ubuntu 24.04 LTS
+This Spotweb installation is tested on Ubuntu Server 24.04 LTS.
 
 ## Install spotweb dependencies
     sudo add-apt-repository ppa:ondrej/php
     sudo apt update
-    sudo apt-get install -y apache2 php8.2 php8.2-curl php8.2-gd php8.2-gmp php8.2-xml php8.2-mbstring php8.2-zip git
+    sudo apt-get install -y apache2 php8.3 php8.2-curl php8.3-gd php8.3-gmp php8.3-xml php8.3-mbstring php8.3-zip git
  
 ### Configure the PHP timezone
-    sudo sed -i "s/^;date.timezone =.*/date.timezone = Europe\/Amsterdam/" /etc/php/8.2/cli/php.ini
-    sudo sed -i "s/^;date.timezone =.*/date.timezone = Europe\/Amsterdam/" /etc/php/8.2/apache2/php.ini
+    sudo sed -i "s/^;date.timezone =.*/date.timezone = Europe\/Amsterdam/" /etc/php/8.3/cli/php.ini
+    sudo sed -i "s/^;date.timezone =.*/date.timezone = Europe\/Amsterdam/" /etc/php/8.3/apache2/php.ini
 
 ### Create database (mysql)
-    sudo apt-get install -y mysql-server mysql-client php8.2-mysql
+    sudo apt-get install -y mysql-server mysql-client php8.3-mysql
     sudo /etc/init.d/apache2 restart
 
 ### Prepare the spotweb database for usage
@@ -74,7 +74,7 @@ I suggest you execute this command in a "screen".
 
 ### DO NOT EXECUTE (until you want to restore a backup)
     sudo su -
-    bzip2 -c -d spotweb-2022-08-02.mysql.bz2 | mysql spotweb
+    bzip2 -c -d spotweb-2024-06-28.mysql.bz2 | mysql spotweb
 
 ### Refresh the database every 4 hours
     sudo crontab -e
