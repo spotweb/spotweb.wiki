@@ -4,7 +4,7 @@ This Spotweb installation is tested on Ubuntu Server 24.04 LTS.
 ## Install spotweb dependencies
     sudo add-apt-repository ppa:ondrej/php
     sudo apt update
-    sudo apt-get install -y apache2 php8.3 php8.3-curl php8.3-gd php8.3-gmp php8.3-xml php8.3-mbstring php8.3-zip git
+    sudo apt-get install -y apache2 php8.3 php8.3-curl php8.3-gd php8.3-gmp php8.3-xml php8.3-mbstring php8.3-zip php-intl git
  
 ### Configure the PHP timezone
     sudo sed -i "s/^;date.timezone =.*/date.timezone = Europe\/Amsterdam/" /etc/php/8.3/cli/php.ini
