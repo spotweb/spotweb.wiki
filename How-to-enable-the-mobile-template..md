@@ -1,4 +1,7 @@
-**Untill merged with master branch - the mobile template is currently only available on the development branch!.**
+**Until merged with master branch - the mobile template is currently only available on the development branch!.**
+
+**If you use the develop branch the valid_template settings will be ignored in ownsettings.php**
+In that case you can skip the comments below. All templates are selectable then in normal settings
 
 Create an `ownsettings.php` file in the root of your spotweb installation with the following contents:
 
